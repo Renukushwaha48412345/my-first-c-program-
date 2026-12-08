@@ -1,0 +1,51 @@
+
+#include <stdio.h>
+
+int main() {
+    int score = 0;
+    char answer;
+
+    printf("=== WELCOME TO C QUIZ GAME ===\n");
+    printf("Answer with A, B, C, or D.\n\n");
+
+    // Question 1
+    printf("1. Who is the creator of C language?\n");
+    printf("A) Guido van Rossum\nB) Dennis Ritchie\nC) James Gosling\nD) Bjarne Stroustrup\n");
+    printf("Your answer: ");
+    scanf(" %c", &answer);
+    if (answer == 'B' || answer == 'b') {
+        printf("Correct!\n\n");
+        score++;
+    } else {
+        printf("Wrong! Correct answer is B.\n\n");
+    }
+
+    // Question 2
+    printf("2. Which symbol is used to end a statement in C?\n");
+    printf("A) :\nB) .\nC) ;\nD) ,\n");
+    printf("Your answer: ");
+    scanf(" %c", &answer);
+    if (answer == 'C' || answer == 'c') {
+        printf("Correct!\n\n");
+        score++;
+    } else {
+        printf("Wrong! Correct answer is C.\n\n");
+    }
+
+    // Question 3
+    printf("3. Which format specifier is used for an integer?\n");
+    printf("A) %%f\nB) %%c\nC) %%s\nD) %%d\n");
+    printf("Your answer: ");
+    scanf(" %c", &answer);
+    if (answer == 'D' || answer == 'd') {
+        printf("Correct!\n\n");
+        score++;
+    } else {
+        printf("Wrong! Correct answer is D.\n\n");
+    }
+
+    printf("=== QUIZ OVER ===\n");
+    printf("Your final score: %d out of 3\n", score);
+
+    return 0;
+}
